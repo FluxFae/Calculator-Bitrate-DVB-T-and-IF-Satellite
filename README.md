@@ -49,8 +49,12 @@ If you want to run or modify this project locally, follow these simple steps. We
 
 *(No backend applies, this is a 100% local/client-side tool)*.
 
-## 🤖 Development & Vibecoding
-This project was orchestrated using vibecoding methodologies with AI agents. The development workflow prioritizes rapid problem resolution and iterative AI collaboration over manual implementation.
+## 🤖 Built with Gentle Shell
+This project was developed with **Gentle Shell**, an agentic development harness for controlled, spec-driven work with AI agents.
+
+<a href="https://github.com/Gentleman-Programming/gentle-ai">
+  <img width="220" src="https://raw.githubusercontent.com/Gentleman-Programming/gentle-ai/main/docs/assets/brand/built-with-gentle-ai.png" alt="Built with Gentle-AI" />
+</a>
 
 ## 🚧 Project Status (As-Is) & Contributions
 This is a personal use tool open-sourced for the community. It currently does not have active maintenance or a planned development roadmap.
